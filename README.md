@@ -1,4 +1,4 @@
-<!doctype html>
+
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -131,7 +131,7 @@
 </dialog>
 
 <script>
-  // [Model, Storage GB, Sale price in ₹, Original price in ₹]
+  // [Model, Storage GB, Sale price in ₹, Original price in ₹2000]
   const INVENTORY = {
     Apple: [
       ['iPhone 16',128,64999,79900], ['iPhone 16 Plus',128,72999,89900],
